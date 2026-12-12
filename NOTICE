@@ -1,0 +1,25 @@
+BI-PoRB (Proof of Red and Blue Score), with Graphus and Bloch Space
+Copyright (C) 2026 Bloch Inc.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
+General Public License as published by the Free Software Foundation, either version 3 of the License, or (at
+your option) any later version (AGPL-3.0-or-later). This program is distributed in the hope that it will be
+useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details. Its full text is in LICENSE.
+
+A file that carries its own licence identifier line ("SPDX-License-Identifier: ...") is governed by that line.
+A file without one is covered by this notice.
+
+Excepted paths, each with its terms and the reason:
+
+- space/public/downloads/Bloch-Space-1.0.0-macOS-universal.zip and Bloch-Space-1.1.0-macOS-universal.zip
+  Terms: the ones each build was published with; this notice does not change them.
+  Reason: builds of the desktop application that were published before this notice. They are kept byte for
+  byte and are pinned by the .sha256 file beside each of them.
+
+No third-party code is copied into this repository. Data that the services fetch from public sources when they
+run (public chain records, the official OFAC lists) is not part of the repository and is not licensed by it.
+
+This notice governs this version of the repository and later ones. Versions published earlier under other terms
+remain available under those terms. Terms other than the ones stated here come only from Bloch Inc., in writing.
+No right to use the names, logos or marks of the project is granted.
